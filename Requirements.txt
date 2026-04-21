@@ -1,0 +1,11 @@
+## 📋 Requisitos Previos
+
+### Windows
+- Python 3.7 o superior
+- Tesseract OCR
+- 4GB RAM recomendado
+
+### Linux/macOS
+- Python 3.7+
+- Tesseract OCR
+- Poppler (opcional, solo para algunas funciones)
